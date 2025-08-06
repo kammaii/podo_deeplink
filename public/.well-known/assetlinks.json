@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "net.awesomekorean.newpodo",
+      "sha256_cert_fingerprints":
+      ["70:92:95:A3:63:58:0D:36:F2:BA:A8:E8:A5:C9:FE:62:A5:2F:00:EC:22:9A:89:56:FF:63:4D:6C:DD:8C:96:40",
+        "30:42:4B:4C:76:3D:E4:E2:B9:02:17:3B:9C:58:CE:0E:F9:FA:86:5E:E1:A9:3F:A2:A4:FA:E2:E1:08:07:60:13"
+      ]
+    }
+  }
+]
